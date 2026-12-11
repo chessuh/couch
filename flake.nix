@@ -16,7 +16,7 @@
           default = pkgs.mkShell {
             packages = with pkgs; [
               git
-              clangd
+              clang-tools
               gcc
             ];
           };
